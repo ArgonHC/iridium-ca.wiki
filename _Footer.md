@@ -1,0 +1,1 @@
+Iridium — self-hosted private certificate authority · [Repository](https://github.com/ArgonHC/iridium-ca) · [Releases](https://github.com/ArgonHC/iridium-ca/releases) · [Report a security issue](https://github.com/ArgonHC/iridium-ca/blob/main/SECURITY.md) · Apache License 2.0
